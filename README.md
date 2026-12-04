@@ -35,7 +35,11 @@ C:\Temp\EnergyReports
 
 
 ## .zip Download enthält: 
-BatteryReport.exe - Administratorrechte sind erforderlich! 
+BatteryReport.exe   Programm
+Anleitung.pdf       Anleitung (Deutsch / English)
+LICENSE.txt         Lizenz
+README.txt          diese Datei
+
 
 
 Nutzung des Tools auf eigene Gefahr! 
