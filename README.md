@@ -1,4 +1,4 @@
-# Battery & Energy Report
+# Mobile Device Battery & Energy Report
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE)
