@@ -5,9 +5,9 @@
 ![Version](https://img.shields.io/badge/Version-1.7-0D9488)
 ![License](https://img.shields.io/badge/Lizenz-Freeware%20privat%20%2F%20Verein%20%2F%20Schule-8A6D00)
 
-![Battery & Energy Report](main.png)
-
 [Deutsch](#deutsch) · [English](#english)
+
+![Battery & Energy Report](main.png)
 
 Tool-Seite und Download: https://alpha10.de/tools/battery-and-energy-report.php
 
